@@ -1,0 +1,21 @@
+Sorting Benchmark Results
+========================================
+
+Quick Sort
+Average Time: 805.68 ms
+Peak Memory: 3.52 MB
+Time Requirement: Not Met
+Memory Requirement: Met
+
+Merge Sort
+Average Time: 2380.58 ms
+Peak Memory: 1.65 MB
+Time Requirement: Not Met
+Memory Requirement: Met
+
+Heap Sort
+Average Time: 49.99 ms
+Peak Memory: 1.19 MB
+Time Requirement: Met
+Memory Requirement: Met
+
